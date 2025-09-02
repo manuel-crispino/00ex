@@ -10,13 +10,13 @@ This is my solution of an **educational project in Go** from [Gophercises](https
 
 ## Project Structure
 
-00-ex/
-├─ go.mod
-├─ main.go
-├─ data/
-│ └─ problems.csv
-└─ helper/
-└─ helper.go
+- 00-ex/
+- ├─ go.mod
+- ├─ main.go
+- ├─ data/
+- │ └─ problems.csv
+- └─ helper/
+- └─ helper.go
 
 - `main.go` → Handles the main program flow: reading the CSV file, calling helper functions, and starting the quiz.  
 - `helper/helper.go` → Contains all the helper functions (`GetData` to parse CSV, `StartQuiz` to run the quiz) and the `Quiz` struct.  
